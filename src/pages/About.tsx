@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Eye, Target, BookOpen, Shield, Heart, Sparkles, Mail } from "lucide-react";
@@ -121,13 +122,17 @@ const About = () => {
                   We understand the importance of child safety. Islam360Kids is built with strong privacy principles:
                 </p>
                 <ul className="list-disc list-inside text-muted-foreground space-y-1 ml-4">
-                  <li>No personal data collection</li>
-                  <li>No advertisements</li>
-                  <li>No social interaction features</li>
-                  <li>Completely safe and secure environment</li>
+                  <li>No accounts or sign-in, and no request for your child's name, email, age or photo</li>
+                  <li>No advertisements, and we never sell personal data</li>
+                  <li>No chat, public profiles or social features</li>
+                  <li>Learning progress and prayer records stay on the device</li>
                 </ul>
                 <p className="text-muted-foreground leading-relaxed mt-4">
-                  Parents can confidently allow their children to use the app without any concerns.
+                  Pronunciation practice is optional and should be used with a parent's or guardian's permission, because the voice recording is sent to Microsoft Azure to be checked. Read our{" "}
+                  <Link to="/privacy-policy" className="text-gold-bright underline underline-offset-4 hover:text-foreground transition-colors">
+                    Privacy Policy
+                  </Link>{" "}
+                  to see exactly what the app uses.
                 </p>
               </div>
 
